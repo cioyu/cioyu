@@ -1,14 +1,6 @@
 # 你好，我是 Cioyu ✦
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=8B9FFF&center=true&vCenter=true&width=500&lines=欢迎来到我的GitHub主页;Linux+系统学习者;Rust+%E2%80%94+我最喜欢的编程语言;保持好奇，探索未知" />
-</p>
-
-<p align="center">
-  <i>在代码与星辰之间，探索技术的无限可能。</i>
-</p>
-
-<p align="center">
   <a href="https://blog.cioyu.top">
     <img src="https://img.shields.io/badge/个人博客-blog.cioyu.top-8B9FFF?style=for-the-badge&logo=blogger&logoColor=white" alt="个人博客" />
   </a>
@@ -41,9 +33,16 @@
 ---
 
 ## ✦ GitHub 数据
-
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=cioyu&locale=cn&show_icons=true&theme=transparent" alt="cioyu's GitHub Stats" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=cioyu&locale=cn&show_icons=true&theme=transparent"
+    alt="cioyu's GitHub Stats"
+    width="450"
+  />
   <br/><br/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=cioyu&locale=cn&layout=compact&theme=transparent" alt="Top Languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=cioyu&locale=cn&layout=compact&theme=transparent"
+    alt="Top Languages"
+    width="450"
+  />
 </div>
