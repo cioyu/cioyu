@@ -47,17 +47,3 @@
   <br/><br/>
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=cioyu&locale=cn&layout=compact&theme=transparent" alt="Top Languages" />
 </div>
-
----
-
-## ✦ 活动轨迹
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cioyu&bg_color=00000000&color=8B9FFF&line=6366F1&point=A78BFA&area=true&hide_border=true" width="100%" alt="GitHub 活动图" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=12,20,24&height=100&section=footer&text=星空之下%20%20探索未知&fontSize=22&fontColor=C9D1FF&animation=fadeIn" width="100%" alt="星空之下，探索未知" />
-</p>
